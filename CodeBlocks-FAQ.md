@@ -2,7 +2,7 @@
 
 #### [CodeBlocks Wiki FAQ](http://wiki.codeblocks.org/index.php?title=FAQ) #
 
-#### [CodeBlocks and Makefiles](http://wiki.codeblocks.org/index.php?title=Code::Blocks_and_Makefiles) #
+#### [CodeBlocks Wiki and Makefiles](http://wiki.codeblocks.org/index.php?title=Code::Blocks_and_Makefiles) #
 
 #### [CodeBlocks Wiki Off Site Documentation](http://wiki.codeblocks.org/index.php?title=Off-site_documentation) #
 

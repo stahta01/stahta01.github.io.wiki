@@ -1,0 +1,13 @@
+__NOTOC__
+[[Category:Code::Blocks Documentation]]
+==== [[User documentation]] ====
+:Articles for Code::Blocks' users.
+
+==== [[Developer documentation]] ====
+:Articles for Code::Blocks' developers.
+
+==== [[FAQ]]====
+:Frequently Asked Questions
+
+==== [[Off-site documentation]] ====
+:Links to external documentation

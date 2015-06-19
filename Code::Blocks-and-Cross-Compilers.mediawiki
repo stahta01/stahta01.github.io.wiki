@@ -7,11 +7,11 @@ This will describe how to setup your Linux box to compile your code for the Wind
 [http://mingw-w64.org MinGW-w64] (Minimalist GNU for 32 and 64 bit Windows). Depending on your distribution, the installation of the needed packages can differ.
 
 ==Installing MinGW ==
-===Ubuntu 6.06===
+===Debian 8 "Jessie" ===
 
-Install the [http://www.mingw.org/ mingw] package from the [https://help.ubuntu.com/community/Repositories/Ubuntu Universe Repository], using synaptics or with the following command:
+Install the [http://mingw-w64.org MinGW-w64] package from the Debian main repository, using synaptics or with the following command:
 
-sudo apt-get install mingw32
+sudo apt-get install mingw-w64
 
 ==Setup Code::Blocks to use the Cross Compiler==
 To let Code::Blocks know about your cross compiler you have to create a new compiler profile. Go to Settings->Compiler and Debugger Settings and create a copy of the current selected compiler. Type in a Name for the new profile e.g. cross_linux and hit enter.

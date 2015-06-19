@@ -4,7 +4,7 @@ This Document will describe how to setup Code::Blocks to use it with a cross com
 
 =Compiling Windows binaries on Linux=
 This will describe how to setup your Linux box to compile your code for the Windows platform using
-[http://www.mingw.org/ MinGW] (Minimalist GNU for Windows). Depending on your distribution, the installation of the needed packages can differ.
+[http://mingw-w64.org MinGW-w64] (Minimalist GNU for 32 and 64 bit Windows). Depending on your distribution, the installation of the needed packages can differ.
 
 ==Installing MinGW ==
 ===Ubuntu 6.06===

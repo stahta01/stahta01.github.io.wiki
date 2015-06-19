@@ -1,6 +1,6 @@
 [[Category:User Documentation]]
 
-This Document will describe how to setup Code::Blocks to use it with a cross compiler. The idea is to create a easy way to develop software under a platform such as Linux, and create an executable for another platform e.g. Windows without booting to the native Operating System.
+This Document will describe how to setup Code::Blocks to use it with a multiarch cross compiler. The idea is to create a easy way to develop software under a platform such as Linux, and create an executable for another platform e.g. Windows without booting to the native Operating System.
 
 =Compiling Windows binaries on Linux=
 This will describe how to setup your Linux box to compile your code for the Windows platform using
@@ -13,7 +13,7 @@ Install the [http://mingw-w64.org MinGW-w64] package from the Debian main reposi
 
 sudo apt-get install mingw-w64
 
-==Setup Code::Blocks to use the Cross Compiler==
+==Setup Code::Blocks to use the Multiarch Cross Compiler==
 To let Code::Blocks know about your cross compiler you have to create a new compiler profile. Go to Settings->Compiler and with the compiler "GNU GCC Compiler" selected; create a copy of it using the "Copy" button. Type in a Name for the new profile e.g. gcc-win32 and hit enter.
 
  [[Image:Settings compiler debugger name.png]] 

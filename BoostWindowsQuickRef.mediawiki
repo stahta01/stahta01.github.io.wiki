@@ -20,7 +20,7 @@ Note: Downloading precompiled bjam seems to be an outdated method.
 To build bjam from source, use bootstrap.bat from Boost base directory.
 Bootstrap.bat assumes you are using msvc compiler, to use Gcc, type "bootstrap.bat gcc"
 
-'''It is highly recommended that you unpack both archives to paths without spaces.''' You should choose a volume with at least 1.5 GB of free space. Typically, the Boost sources and Boost Jam are unpacked in separate locations, ending up with "<path>\boost_1_47_0" and "<path>\boost-jam-3.1.18-1-ntx86".
+'''It is highly recommended that you unpack both archives to paths without spaces.''' You should choose a volume with at least 1.5 GB of free space. Typically, the Boost sources and Boost Jam are unpacked in separate locations, ending up with "<path>\boost_1_59_0" and "<path>\boost-jam-3.1.18-1-ntx86".
 
 == Build Boost ==
 ''This step is unnecessary if you are using the '''BoostPro installer''' ''

@@ -1,6 +1,6 @@
 [[Category:User Documentation]]
 '''''A beginner's quick reference for setting up Boost with Code::Blocks in Windows'''''<br/>
-<span style="font-size:smaller">Supported compilers: MinGW or MSVC</span>
+<span style="font-size:smaller">Supported compilers: MinGW gcc version 4.7.1 (tdm-1) </span>
 
 
 '''Important Requirements:'''

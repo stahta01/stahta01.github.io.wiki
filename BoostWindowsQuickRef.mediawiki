@@ -12,7 +12,7 @@
 You can download the Boost source code and compile it yourself; or, you can use a web-based installer to download pre-built libraries (No idea right now if pre-built libraries exist for MinGW; I plan to try making some).
 
 === Boost Source Code ===
-The Boost libraries are distributed as source code archived in .7z, .tar.bz2, .tar.gz, or .zip format; choose whichever archive format is easiest for you to unpack. The current stable release of Boost is '''1.47.0'''. [http://sourceforge.net/projects/boost/files/boost/1.59.0/ Click here to browse the Boost 1.59.0 version info and files]. You can check the Boost home page at [http://www.boost.org/ boost.org] to see if a newer stable version is available.
+The Boost libraries are distributed as source code archived in .7z, .tar.bz2, .tar.gz, or .zip format; choose whichever archive format is easiest for you to unpack. The current stable release of Boost is '''1.59.0'''. [http://sourceforge.net/projects/boost/files/boost/1.59.0/ Click here to browse the Boost 1.59.0 version info and files]. You can check the Boost home page at [http://www.boost.org/ boost.org] to see if a newer stable version is available.
 
 You also need to download Boost Jam in order to build Boost. The current stable release of Boost Jam is '''3.1.18'''. [http://sourceforge.net/projects/boost/files/boost-jam/3.1.18/boost-jam-3.1.18-1-ntx86.zip Click here to download Boost Jam for Windows] (boost-jam-3.1.18-1-ntx86.zip; 121.4 KB).
 

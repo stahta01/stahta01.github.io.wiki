@@ -4,15 +4,15 @@
 
 
 '''Important Requirements:'''
-* '''Windows compiler''' - You need to have correctly installed the free [http://www.mingw.org/ MinGW/GCC] compiler or one of [http://msdn.microsoft.com/vstudio/ Microsoft's compilers] (the [http://msdn.microsoft.com/vstudio/express/ Express editions] are free, but you must also install the [http://www.microsoft.com/downloads/details.aspx?familyid=0baf2b35-c656-4969-ace8-e4c0c0716adb Platform SDK]). The [http://www.codeblocks.org/downloads/5#windows latest stable release of Code::Blocks] includes a MinGW-bundled version which includes all necessary packages; or, if you install it by hand, you need at least the gcc-core, gcc-g++, binutils, w32api, and mingw32-make packages. Also, ensure that the folder containing the compiler executables (typically C:\Program Files\CodeBlocks\bin) is in your [http://vlaurie.com/computers2/Articles/environment.htm#editing Windows PATH environment variable].
+* '''Windows compiler''' - You need to have correctly installed the TDM MinGW GCC 4.7.1 compiler (This is packaged as part of Code::Blocks 13.12); These directions might work with other versions of MinGW or they might not. The [http://www.codeblocks.org/downloads/5#windows latest stable release of Code::Blocks] includes a MinGW-bundled version which includes all necessary packages; or, if you install it by hand, you need at least the gcc-core, gcc-g++, binutils, w32api, and mingw32-make packages. Also, ensure that the folder containing the compiler executables (typically C:\Program Files\CodeBlocks\bin) is in your [http://vlaurie.com/computers2/Articles/environment.htm#editing Windows PATH environment variable].
 * '''Recent version of Code::Blocks''' - You need to have successfully installed and run a recent version of Code::Blocks – either [http://www.codeblocks.org/downloads/5#windows the latest stable release] or [http://forums.codeblocks.org/index.php/board,20.0.html a recent nightly build].
 
 
 == Download Boost ==
-You can download the Boost source code and compile it yourself, or, ''only if you are using MSVC 2003 (7.1) or later'', you can use a web-based installer to download pre-built libraries.
+You can download the Boost source code and compile it yourself; or, you can use a web-based installer to download pre-built libraries (No idea right now if pre-built libraries exist for MinGW; I plan to try making some).
 
 === Boost Source Code ===
-The Boost libraries are distributed as source code archived in .7z, .tar.bz2, .tar.gz, or .zip format; choose whichever archive format is easiest for you to unpack. The current stable release of Boost is '''1.47.0'''. [http://www.boost.org/users/news/version_1_47_0 Click here to browse the Boost 1.47.0 version info and files]. You can check the Boost home page at [http://www.boost.org/ boost.org] to see if a newer stable version is available.
+The Boost libraries are distributed as source code archived in .7z, .tar.bz2, .tar.gz, or .zip format; choose whichever archive format is easiest for you to unpack. The current stable release of Boost is '''1.47.0'''. [http://sourceforge.net/projects/boost/files/boost/1.59.0/ Click here to browse the Boost 1.59.0 version info and files]. You can check the Boost home page at [http://www.boost.org/ boost.org] to see if a newer stable version is available.
 
 You also need to download Boost Jam in order to build Boost. The current stable release of Boost Jam is '''3.1.18'''. [http://sourceforge.net/projects/boost/files/boost-jam/3.1.18/boost-jam-3.1.18-1-ntx86.zip Click here to download Boost Jam for Windows] (boost-jam-3.1.18-1-ntx86.zip; 121.4 KB).
 
@@ -22,20 +22,16 @@ Bootstrap.bat assumes you are using msvc compiler, to use Gcc, type "bootstrap.b
 
 '''It is highly recommended that you unpack both archives to paths without spaces.''' You should choose a volume with at least 1.5 GB of free space. Typically, the Boost sources and Boost Jam are unpacked in separate locations, ending up with "<path>\boost_1_47_0" and "<path>\boost-jam-3.1.18-1-ntx86".
 
-=== Boost Installer for MSVC 2003 (7.1) or later ===
-BoostPro Computing distributes a free web-based installer that will download and install prebuilt versions of the Boost libraries for MSVC. [http://www.boostpro.com/download Click here to browse the BoostPro Free Downloads]. The amount of space used by the installation varies depending on which libraries and variants you choose.
-
-
 == Build Boost ==
 ''This step is unnecessary if you are using the '''BoostPro installer''' ''
 
-* Open up a command prompt for building. If you are using MinGW/GCC, simply use the standard Windows command shell (open the Start menu, click "Run...", enter "cmd" and hit OK). If you are using MSVC, you should use the special command shell which sets up the correct environment variables for you. If you use a version of MSVC which required you to download the Platform SDK separately, ensure that whichever command environment you use includes the Platform SDK tools and paths as well as the standard compiler tools and paths.
+* Open up a command prompt for building. If you are using MinGW/GCC, simply use the standard Windows command shell (open the Start menu, click "Run...", enter "cmd" and hit OK). 
 * Ensure that Boost Jam is in the PATH environment variable (where <path> is the path you unpacked Boost Jam to):
  PATH <path>\boost-jam-3.1.18-1-ntx86;%PATH%
 * Ensure that the compiler is in the PATH environment variable:
  PATH C:\Program Files (x86)\CodeBlocks\MinGW\bin;%PATH%
 * Change to the Boost sources directory (where <path> is the path you unpacked the Boost sources to):
- cd /D <path>\boost_1_47_0
+ cd /D <path>\boost_1_59_0
 ''Note: the ''<code>/D</code>'' flag after ''<code>cd</code>'' may be omitted from the command; it simply allows command prompt to change drives if necessary.''
 * Execute the build command. The recommended command to use for '''MinGW/GCC''' is (where <installpath> is where you want the Boost headers and libraries; typically C:\Program Files\CodeBlocks):
  bjam --toolset=gcc "--prefix=<installpath>" install
@@ -52,7 +48,7 @@ This step only needs to be performed once, after which the [[Global compiler var
 * Open the Settings menu and select "Global variables..."
 * Click the "New" button next to the Current variable list, specify a name like "boost", and hit OK
 * In the "base" field of the Builtin fields section, browse for the base of your Boost installation -- the path you specified in the --prefix option of the build command
-<!-- * In the "include" field, browse for the "include\boost-1_47" subfolder of your Boost installation -- it should be the path in the "base" field with "\include\boost-1_42" tacked on. Not valid anymore. -->
+<!-- * In the "include" field, browse for the "include\boost-1_59" subfolder of your Boost installation -- it should be the path in the "base" field with "\include\boost-1_59" tacked on. Not valid anymore. -->
 * In the "lib" field, browse for the "stage\lib" subfolder of your Boost installation -- it should be the path in the "base" field with "\stage\lib" tacked on. (This is the folder that contains either multiple <tt>lib*.a</tt> or <tt>*.lib</tt> files.)
 * Hit the Close button to save your global variable
 
@@ -67,15 +63,15 @@ This step only needs to be performed once, after which the [[Global compiler var
 === Include Boost headers and link with Boost libraries ===
 Your project is now ready to use the Boost libraries. For each library you want to use, do the following:
 * <tt>#include <boost/*.hpp></tt> in your source file
-* In your project's build options, highlight the root of your project, select the "Linker settings" tab, and add "<tt>boost_*-mgwXX-mt-1_47</tt>" to your Link libraries
-For example, use "<tt>#include <boost/filesystem.hpp></tt>", "<tt>boost_filesystem-mgw45-mt-1_47</tt>" and "<tt>boost_system-mgw45-mt-1_47</tt>" to use boost.filesystem.
+* In your project's build options, highlight the root of your project, select the "Linker settings" tab, and add "<tt>boost_*-mgwXX-mt-1_59</tt>" to your Link libraries
+For example, use "<tt>#include <boost/filesystem.hpp></tt>", "<tt>boost_filesystem-mgw45-mt-1_59</tt>" and "<tt>boost_system-mgw45-mt-1_59</tt>" to use boost.filesystem.
 
 settings compiler & debugger linker settings add
 
 examples: (order does matter)
-F:\CodeBlocks\lib\libboost_regex-mgw44-1_51.a
-F:\CodeBlocks\lib\libboost_thread-mgw44-mt-1_51.a
-F:\CodeBlocks\lib\libboost_chrono-mgw44-1_51.a
+F:\CodeBlocks\lib\libboost_regex-mgw44-1_59.a
+F:\CodeBlocks\lib\libboost_thread-mgw44-mt-1_59.a
+F:\CodeBlocks\lib\libboost_chrono-mgw44-1_59.a
 f:\codeblocks\lib\*.a
 
 == Test boost installation==
@@ -85,4 +81,4 @@ After the installation, you can use these [http://beans.seartipy.com/2006/03/16/
 
 '''Do I need to link with a library for every Boost component I use?'''
 
-No. Only some of the Boost components require pre-compilation and additional linked-in code. You can even skip building Boost altogether, if you'll only need components without a link-time library. If you want to know whether a specific component requires a pre-built library, just try including the header(s) without making any linker additions. If you get undefined reference errors, you'll need to add the component's library. Boost maintains a [http://www.boost.org/doc/libs/1_47_0/more/getting_started/windows.html#header-only-libraries list] of which libraries require pre-compilation. (An undefined reference error including <tt>WSA</tt> requires the windows sockets libraries, <tt>ws2_32</tt> and <tt>wsock32</tt>.)
+No. Only some of the Boost components require pre-compilation and additional linked-in code. You can even skip building Boost altogether, if you'll only need components without a link-time library. If you want to know whether a specific component requires a pre-built library, just try including the header(s) without making any linker additions. If you get undefined reference errors, you'll need to add the component's library. Boost maintains a [http://www.boost.org/doc/libs/1_59_0/more/getting_started/windows.html#header-only-libraries list] of which libraries require pre-compilation. (An undefined reference error including <tt>WSA</tt> requires the windows sockets libraries, <tt>ws2_32</tt> and <tt>wsock32</tt>.)

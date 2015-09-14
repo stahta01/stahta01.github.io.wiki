@@ -28,7 +28,7 @@ Bootstrap.bat assumes you are using msvc compiler, to use Gcc, type "bootstrap.b
 ''For 32-bit Windows Operating System(OS)''
  SET PATH=C:\Program Files\CodeBlocks\MinGW\bin;%PATH%
 * Change to the Boost sources directory (where <path> is the path you unpacked the Boost sources to):
- cd /D <path>\boost_1_57_0
+ cd /D [path]\boost_1_57_0
 ''Note: the ''<code>/D</code>'' flag after ''<code>cd</code>'' may be omitted from the command; it simply allows command prompt to change drives if necessary.''
 * Execute the build command. The recommended command to use for '''MinGW/GCC''' is (where <installpath> is where you want the Boost headers and libraries; typically C:\Program Files\CodeBlocks):
  bjam --toolset=gcc "--prefix=<installpath>" install

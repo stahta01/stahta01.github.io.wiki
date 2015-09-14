@@ -30,10 +30,10 @@ Bootstrap.bat assumes you are using msvc compiler, to use Gcc, type "bootstrap.b
 * Change to the Boost sources directory (where [path] is the path you unpacked the Boost sources to):
  cd /D [path]\boost_1_57_0
 ''Note: the ''<code>/D</code>'' flag after ''<code>cd</code>'' may be omitted from the command; it simply allows command prompt to change drives if necessary.''
-* Execute the build command. The recommended command to use for '''MinGW/GCC''' is (where <installpath> is where you want the Boost headers and libraries; typically C:\Program Files\CodeBlocks):
- bjam --toolset=gcc "--prefix=<installpath>" install
-* The recommended command to use for '''MSVC''' is (where <installpath> is where you want the Boost headers and libraries):
- bjam --toolset=msvc "--prefix=<installpath>" install
+* Execute the build command. The recommended command to use for '''MinGW/GCC''' is (where [installpath] is where you want the Boost headers and libraries; typically C:\Program Files\CodeBlocks):
+ bjam --toolset=gcc "--prefix=[installpath]" install
+* The recommended command to use for '''MSVC''' is (where [installpath] is where you want the Boost headers and libraries):
+ bjam --toolset=msvc "--prefix=[installpath]" install
 * This step will generally take 5-20 minutes, depending on the capabilities of your PC.
 * The above commands will build release, multithreaded, DLL versions of the Boost libraries. If you want other variants, add --build-type=complete to the command line. This will take a much longer amount of time to build.
 
@@ -69,7 +69,7 @@ examples: (order does matter)
 F:\CodeBlocks\lib\libboost_regex-mgw47-1_57.a
 F:\CodeBlocks\lib\libboost_thread-mgw47-mt-1_57.a
 F:\CodeBlocks\lib\libboost_chrono-mgw47-1_57.a
-f:\codeblocks\lib\*.a
+''And the rest of the Libraries''
 
 == Test boost installation==
 After the installation, you can use these [http://beans.seartipy.com/2006/03/16/how-to-test-c-boost-installation/ two examples]  to test whether your boost installation and the configuration of your Code::Blocks are successful. If it fails, [http://forums.codeblocks.org/index.php/topic,15164.0.html this post] may have some useful information.

@@ -72,7 +72,7 @@ F:\CodeBlocks\lib\libboost_chrono-mgw47-1_57.a
 ''And the rest of the Libraries''
 
 == Test boost installation==
-After the installation, you can use these [http://beans.seartipy.com/2006/03/16/how-to-test-c-boost-installation/ two examples]  to test whether your boost installation and the configuration of your Code::Blocks are successful. If it fails, [http://forums.codeblocks.org/index.php/topic,15164.0.html this post] may have some useful information.
+After the installation, you can use these [https://tabreziqbal.wordpress.com/2006/03/16/how-to-test-c-boost-installation/ two examples]  to test whether your boost installation and the configuration of your Code::Blocks are successful. If it fails, [http://forums.codeblocks.org/index.php/topic,15164.0.html this post] may have some useful information.
 
 == Frequently Asked Questions ==
 

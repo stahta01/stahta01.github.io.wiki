@@ -4,7 +4,7 @@
 
 
 '''Important Requirements:'''
-* '''Windows compiler''' - You need to have correctly installed the TDM MinGW GCC 4.7.1 compiler (This is packaged as part of Code::Blocks 13.12); These directions might work with other versions of MinGW or they might not. The [http://www.codeblocks.org/downloads/5#windows latest stable release of Code::Blocks] includes a MinGW-bundled version which includes all necessary packages; or, if you install it by hand, you need at least the gcc-core, gcc-g++, binutils, w32api, and mingw32-make packages. Also, ensure that the folder containing the compiler executables (typically C:\Program Files\CodeBlocks\bin) is in your [http://vlaurie.com/computers2/Articles/environment.htm#editing Windows PATH environment variable].
+* '''Windows compiler''' - You need to have correctly installed the TDM MinGW GCC 4.7.1 compiler (This is packaged as part of Code::Blocks 13.12); These directions might work with other versions of MinGW or they might not. The [http://www.codeblocks.org/downloads/5#windows latest stable release of Code::Blocks] includes a MinGW-bundled version which includes all necessary packages; or, if you install it by hand, you need at least the gcc-core, gcc-g++, binutils, w32api, and mingw32-make packages.
 * '''Recent version of Code::Blocks''' - You need to have successfully installed and run a recent version of Code::Blocks – either [http://www.codeblocks.org/downloads/5#windows the latest stable release] or [http://forums.codeblocks.org/index.php/board,20.0.html a recent nightly build].
 
 

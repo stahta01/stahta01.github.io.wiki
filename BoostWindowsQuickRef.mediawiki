@@ -23,7 +23,10 @@ Bootstrap.bat assumes you are using msvc compiler, to use Gcc, type "bootstrap.b
 == Build Boost ==
 * Open up a command prompt for building. If you are using MinGW/GCC, simply use the standard Windows command shell (open the Start menu, click "Run...", enter "cmd" and hit OK). 
 * Ensure that the compiler is in the PATH environment variable:
- PATH C:\Program Files (x86)\CodeBlocks\MinGW\bin;%PATH%
+ ''For 64-bit Windows Operating System(OS)''
+ SET PATH=C:\Program Files (x86)\CodeBlocks\MinGW\bin;%PATH%
+ ''For 32-bit Windows Operating System(OS)''
+ SET PATH=C:\Program Files\CodeBlocks\MinGW\bin;%PATH%
 * Change to the Boost sources directory (where <path> is the path you unpacked the Boost sources to):
  cd /D <path>\boost_1_57_0
 ''Note: the ''<code>/D</code>'' flag after ''<code>cd</code>'' may be omitted from the command; it simply allows command prompt to change drives if necessary.''

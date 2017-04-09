@@ -4,8 +4,8 @@ Partly based on [wxWidgets Using Makefiles](https://wiki.wxwidgets.org/Using_Mak
 and on [wxWidgets_with_MinGW](https://wiki.wxwidgets.org/Compiling_wxWidgets_with_MinGW)
 
 | wxWidgets version | 2.8.12        | 3.0.2  |
-| -------------:|:-------------:|:-----|
-| GCC Version | | |  
-| 4.7.1      | ??? | $1600 |
-| 4.8.1      | ???      |   $12 |
-| 4.9.2      | ???      |    $1 |
+| -----------------:|:------------- |:-----  |
+| GCC Version       |               |        |  
+| 4.7.1             | ???           | CXXFLAGS=-fno-keep-inline-dllexport |
+| 4.8.1             | ???           | CXXFLAGS=-fno-keep-inline-dllexport |
+| 4.9.2             | ???           | CXXFLAGS=-std=gnu++11 |

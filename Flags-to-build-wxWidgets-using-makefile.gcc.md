@@ -6,5 +6,4 @@ This page is a work in progress.
 | 4.7.1             | ???           | CXXFLAGS=-fno-keep-inline-dllexport |
 | 4.8.1             | ???           | CXXFLAGS=-fno-keep-inline-dllexport |
 | 4.9.2             | ???           | CXXFLAGS=-std=gnu++11 |
-| 5.1.0             | ???           | CXXFLAGS=-std=gnu++11 |
-| 5.1.0 cont.       |               | CPPFLAGS=-DHAVE_TR1_TYPE_TRAITS |
+| 5.1.0             | ???           | CXXFLAGS=-std=gnu++11 CPPFLAGS=-DHAVE_TR1_TYPE_TRAITS |

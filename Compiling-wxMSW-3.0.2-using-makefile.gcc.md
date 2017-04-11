@@ -1,7 +1,7 @@
 This page is a work in progress.
 ***
 ### Installing the wxWidgets Source Code
-The wxWidgets 3.0.2 distribution can be found at the [https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.2/wxWidgets-3.0.2.7z wxWidgets download site]. 
+The wxWidgets 3.0.2 distribution can be found at the [wxWidgets download site](https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.2/wxWidgets-3.0.2.7z). 
 
 If you use the plain zip version, make sure to unzip using the full path. Otherwise the directories won't be created correctly.
 

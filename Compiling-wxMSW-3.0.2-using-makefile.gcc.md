@@ -1,5 +1,5 @@
-These are the instructions for compiling wxWidgets for use with Code::Blocks. They are primarily intended in preparation for compiling Code::Blocks itself but (hopefully) may also help installing wxWidgets for general development using that framework.
-
+This page is a work in progress.
+***
 ### Installing the wxWidgets Source Code
 The wxWidgets 3.0.2 distribution can be found at the [https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.2/wxWidgets-3.0.2.7z wxWidgets download site]. 
 

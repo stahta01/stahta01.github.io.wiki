@@ -1,15 +1,11 @@
 These are the instructions for compiling wxWidgets for use with Code::Blocks. They are primarily intended in preparation for compiling Code::Blocks itself but (hopefully) may also help installing wxWidgets for general development using that framework.
 
-== Installing MinGW ==
-Directions to install MinGW for Code::Blocks can be found here.
-[[MinGW installation]]
-
-== Installing the wxWidgets Source Code ==
-The wxWidgets 2.8.12 distribution can be found at the [http://www.wxwidgets.org/downloads/#previous_stable wxWidgets download site]. (Note that there is also a winhelp file available.) You can choose between an installer and a zip file. You can just get the zip file because the installer is also a zipped version.
+### Installing the wxWidgets Source Code
+The wxWidgets 3.0.2 distribution can be found at the [https://github.com/wxWidgets/wxWidgets/releases/download/v3.0.2/wxWidgets-3.0.2.7z wxWidgets download site]. 
 
 If you use the plain zip version, make sure to unzip using the full path. Otherwise the directories won't be created correctly.
 
-'''NOTE:''' For the remainder of these instructions we call the wxWidgets directory ''<WXWIN>''. You have to change it to your corresponding directory (e.g. "C:\wxMSW-2.8.12\wxMSW-2.8.12" or "C:\wxWidgets-2.8.12\wxWidgets-2.8.12").
+'''NOTE:''' For the remainder of these instructions we call the wxWidgets directory ''<WXWIN>''. You have to change it to your corresponding directory (e.g. "C:\wxMSW-3.0.2\wxMSW-3.0.2" or "C:\wxWidgets-3.0.2\wxWidgets-3.0.2").
 
 '''NOTE:''' You do not need MSYS. Furthermore, you cannot have MSYS in your path, or the wxWidgets compilation will fail. Thus, if you have MSYS installed, ensure that ''<MSYS>\bin'' '''is not''' in your path before compiling wxWidgets. wxWidgets must be compiled from a "regular" command line (like cmd.exe), not from a Unix-like shell. The same problem could arise if Cygwin is in the path.
 
@@ -27,8 +23,8 @@ The version should read 3.80 or higher.
 To compile wxWidgets, open the command prompt window and change to the wxWidgets directory:
  <tt>cd /D <WXWIN>\build\msw</tt>
 
- <tt>SET PATH=<MINGW>\bin;<MINGW>\mingw32\bin</tt>
-'''NOTE:''' This is normally SET PATH=C:\MingGW\bin;C:\MingGW\mingw32\bin
+ <tt>SET PATH=<MINGW>\bin</tt>
+'''NOTE:''' This is normally SET PATH=C:\MingGW\bin
 
 Now clean up the source:
  mingw32-make -f makefile.gcc MONOLITHIC=1 SHARED=1 UNICODE=1 BUILD=release clean

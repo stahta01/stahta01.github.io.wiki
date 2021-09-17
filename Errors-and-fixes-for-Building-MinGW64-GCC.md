@@ -7,3 +7,21 @@
 ### Fix is using relative instead of absolute path in GCC configure command
 ## See also
 ### [MinGW issue 1563](https://sourceforge.net/p/mingw/bugs/1563/)
+
+# Problem 2
+## Error
+### checking for suffix of object files... configure: error:
+### configure: error: cannot compute suffix of object files: cannot compile
+### See `config.log' for more details
+### make[1]: *** [Makefile:13005: configure-target-libgcc] Error 1
+
+## Multipart solution if the problem was "cc1" was not in the path
+
+### Add the location the compiler bin files are going to be installed to an exported path
+``export PATH="${BUILD_PREFIX}/bin:${PATH}"
+### Add the "make all-gcc" and "make install-gcc" this installs cc1 to the path exported
+``make all-gcc
+``make install-gcc
+### The two commands below are likely what was already being done
+``make all
+``make install

@@ -20,10 +20,10 @@
 ### Add the location the compiler bin files are going to be installed to an exported path
 `export PATH="${BUILD_PREFIX}/bin:${PATH}"`
 ### Add the "make all-gcc" and "make install-gcc" this installs cc1 to the path exported
-`make all-gcc && `
-`make install-gcc
+`make all-gcc && 
+make install-gcc
 `
 ### The two commands below are likely what was already being done
-`make all && `
-`make install
+`make all && 
+make install
 `

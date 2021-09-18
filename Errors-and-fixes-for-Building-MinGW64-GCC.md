@@ -3,7 +3,7 @@
 ### gcc/../libcpp/include/line-map.h: No such file or directory
 ## Partial Command
 ### build/gengtype.exe -I gtyp-input.list -w tmp-gtype.state
-## Possible Fix
+## Confirmed Fix
 ### Fix is using relative instead of absolute path in GCC configure command
 ## See also
 ### [MinGW issue 1563](https://sourceforge.net/p/mingw/bugs/1563/)
@@ -15,10 +15,10 @@
 ### See `config.log' for more details
 ### make[1]: *** [Makefile:13005: configure-target-libgcc] Error 1
 
-## Multipart solution if the problem was "cc1" was not in the path
+## Possible Multipart solution if the problem was "cc1" was not in the path
 
 ### Add the location the compiler bin files are going to be installed to an exported path
-`export PATH="${BUILD_PREFIX}/bin:${PATH}"`
+`export PATH="<prefix>/lib/gcc/x86_64-w64-mingw32/<version>:$PATH"`
 ### Add the "make all-gcc" and "make install-gcc" this installs cc1 to the path exported
 `make all-gcc && 
 make install-gcc

@@ -17,7 +17,7 @@
 
 ## Possible Multipart solution if the problem was "cc1" was not in the path
 
-### Add the location the compiler bin files are going to be installed to an exported path
+### Add the location the cc1 file installation to an exported path
 `export PATH="<prefix>/lib/gcc/x86_64-w64-mingw32/<version>:$PATH"`
 ### Add the "make all-gcc" and "make install-gcc" this installs cc1 to the path exported
 `make all-gcc && 

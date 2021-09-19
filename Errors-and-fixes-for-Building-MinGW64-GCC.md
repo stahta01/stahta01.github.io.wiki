@@ -5,12 +5,10 @@
 ### build/gengtype.exe -I gtyp-input.list -w tmp-gtype.state
 ## Confirmed Fix
 ### Fix is using relative instead of absolute path in GCC configure command
-## See also
-### [MinGW issue 1563](https://sourceforge.net/p/mingw/bugs/1563/)
+## See also [MinGW issue 1563](https://sourceforge.net/p/mingw/bugs/1563/)
 
 # Problem 2
 ## Error
 ### checking for suffix of object files... configure: error:
 ### configure: error: cannot compute suffix of object files: cannot compile
-## See also
-### [GCC FAQ configure_suffix](https://gcc.gnu.org/wiki/FAQ#configure_suffix)
+## See also [GCC FAQ configure_suffix](https://gcc.gnu.org/wiki/FAQ#configure_suffix)

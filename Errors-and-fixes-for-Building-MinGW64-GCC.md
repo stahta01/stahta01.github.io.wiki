@@ -8,7 +8,14 @@
 ## See also [MinGW issue 1563](https://sourceforge.net/p/mingw/bugs/1563/)
 
 # Problem 2
+### Problem details
+#### Happened during build of target-libgcc
+#### The make target was "all"
 ## Error
 ### checking for suffix of object files... configure: error:
 ### configure: error: cannot compute suffix of object files: cannot compile
 ## See also [GCC FAQ configure_suffix](https://gcc.gnu.org/wiki/FAQ#configure_suffix)
+## Fix
+### Add next line before "make all" command
+`PATH=${srcdir}/build-${_build_suffix}/gcc:${PATH}`
+#### ${srcdir}/build-${_build_suffix} is the build folder used

@@ -18,4 +18,4 @@
 ## Fix
 ### Add next line before "make all" command
 `PATH=${srcdir}/build-${_build_suffix}/gcc:${PATH}`
-#### ${srcdir}/build-${_build_suffix} is the build folder used
+#### Where ${srcdir}/build-${_build_suffix} is the GCC build folder used

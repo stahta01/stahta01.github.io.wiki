@@ -10,7 +10,7 @@
 # Problem 2
 ### Problem details
 #### Happened during build of target-libgcc
-#### The make target was "all"
+#### The make command was "make all"
 ## Error
 ### checking for suffix of object files... configure: error:
 ### configure: error: cannot compute suffix of object files: cannot compile

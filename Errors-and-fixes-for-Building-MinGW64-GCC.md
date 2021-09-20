@@ -17,5 +17,5 @@
 ## See also [GCC FAQ configure_suffix](https://gcc.gnu.org/wiki/FAQ#configure_suffix)
 ## Fix
 ### Add next line before "make all" command
-`PATH=${srcdir}/build-${_build_suffix}/gcc:${PATH}`
+`export PATH=${srcdir}/build-${_build_suffix}/gcc:${PATH}`
 #### Where ${srcdir}/build-${_build_suffix} is the GCC build folder used

@@ -1,0 +1,1 @@
+[Plugins](https://plugins.geany.org/)
